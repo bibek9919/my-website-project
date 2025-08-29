@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bootstrap Framework – CET138 ePortfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">CET138 ePortfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample"
+      aria-controls="navbarsExample" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarsExample">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<header class="container py-5">
+  <h1 class="display-5 fw-bold text-primary">Bootstrap Framework</h1>
+  <p class="lead">Bootstrap is a popular front-end framework that helps developers create responsive and modern web
+    designs quickly using pre-built classes and components.</p>
+</header>
+
+<!-- What is Bootstrap -->
+<section class="container py-4">
+  <h2 class="h4 mb-3 text-secondary">What is Bootstrap?</h2>
+  <p>Bootstrap is an open-source front-end toolkit for developing responsive and mobile-first websites. It includes:</p>
+  <ul>
+    <li>A responsive grid system</li>
+    <li>Pre-styled UI components (buttons, cards, navbars, etc.)</li>
+    <li>Utility classes for spacing, colors, typography</li>
+    <li>JavaScript plugins (modals, tooltips, carousels, etc.)</li>
+  </ul>
+</section>
+
+<!-- Example 1: Grid System -->
+<section class="container py-4">
+  <h2 class="h4 mb-3 text-secondary">1. Bootstrap Grid System</h2>
+  <p>The grid system divides the page into 12 columns. You can control layout for different screen sizes using classes
+    like <code>.col-sm-</code>, <code>.col-md-</code>, <code>.col-lg-</code>.</p>
+  <div class="row text-center">
+    <div class="col-md-4 p-3 bg-light border">Column 1</div>
+    <div class="col-md-4 p-3 bg-light border">Column 2</div>
+    <div class="col-md-4 p-3 bg-light border">Column 3</div>
+  </div>
+</section>
+
+<!-- Example 2: Buttons -->
+<section class="container py-4">
+  <h2 class="h4 mb-3 text-secondary">2. Buttons</h2>
+  <p>Bootstrap offers different button styles using classes like <code>.btn-primary</code>, <code>.btn-success</code>,
+    <code>.btn-outline-*</code>.</p>
+  <div class="d-flex flex-wrap gap-2">
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-outline-dark">Outline</button>
+  </div>
+</section>
+
+<!-- Example 3: Cards -->
+<section class="container py-4">
+  <h2 class="h4 mb-3 text-secondary">3. Cards</h2>
+  <p>Cards are flexible containers for content like text, images, or links.</p>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Sample">
+        <div class="card-body">
+          <h5 class="card-title">Sample Card</h5>
+          <p class="card-text">This is an example of a Bootstrap card with text and image.</p>
+          <a href="#" class="btn btn-primary btn-sm">Read More</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">Card Without Image</h5>
+          <p class="card-text">Cards can be text-only too.</p>
+          <a href="#" class="btn btn-success btn-sm">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Example 4: Modal -->
+<section class="container py-4">
+  <h2 class="h4 mb-3 text-secondary">4. Modal (Popup)</h2>
+  <p>Bootstrap provides modals for dialogs or popups.</p>
+  <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">Open Modal</button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Bootstrap Modal</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          This is an example of a modal popup using Bootstrap.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Example 5: Accordion -->
+<section class="container py-4">
+  <h2 class="h4 mb-3 text-secondary">5. Accordion (Collapsible Sections)</h2>
+  <p>Use accordions to organize content in collapsible sections.</p>
+  <div class="accordion" id="accordionExample">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+          Why use Bootstrap?
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          Bootstrap makes web design faster, responsive, and consistent across devices.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+          Is Bootstrap free?
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          Yes, Bootstrap is completely open-source and free to use.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-5 mt-5 bg-light border-top">
+  <div class="container text-center small">
+    <p class="mb-1">© 2025 CET138 Full Stack Development – ePortfolio</p>
+    <p class="mb-0">Built with HTML, CSS, Bootstrap, and JavaScript</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
